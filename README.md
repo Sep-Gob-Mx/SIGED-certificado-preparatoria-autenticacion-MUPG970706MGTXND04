@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MUPG970706MGTXND04
+MUPG970706MGTXND04
